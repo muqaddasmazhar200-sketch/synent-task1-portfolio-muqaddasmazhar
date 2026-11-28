@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Muqaddas Mazhar | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+   <!-- ============ HEADER ============ -->
+  <header class="site-header" id="home">
+    <nav class="nav">
+      <a class="nav-logo" href="#home" aria-label="Muqaddas Mazhar, home">
+        <svg class="logo-mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#f2b84b"/>
+          <path d="M11 35V14l13 14 13-14v21" fill="none" stroke="#12222e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Muqaddas Mazhar</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-text">
+        <p class="hero-hello">Hello, I'm</p>
+        <h1 class="hero-name">Muqaddas Mazhar</h1>
+        <p class="hero-title">MERN Stack Developer &amp; BSCS Student</p>
+
+        <ul class="chips">
+          <li>MongoDB</li>
+          <li>Express</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>MySQL</li>
+        </ul>
+
+        <div class="hero-buttons">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn btn-outline" href="#skills">See my skills</a>
+        </div>
+      </div>
+
+      <div class="code-card" aria-hidden="true">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+<pre><code><span class="c-key">const</span> developer = {
+  name: <span class="c-str">"Muqaddas Mazhar"</span>,
+  degree: <span class="c-str">"BSCS, IUB"</span>,
+  stack: [<span class="c-str">"MongoDB"</span>, <span class="c-str">"Express"</span>,
+          <span class="c-str">"React"</span>, <span class="c-str">"Node"</span>],
+  database: <span class="c-str">"MySQL"</span>,
+  internships: <span class="c-key">3</span>
+};</code></pre>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+        <!-- ============ ABOUT ME ============ -->
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="avatar" aria-hidden="true">MM</div>
+        <div class="about-text">
+          <p>
+            I'm Muqaddas Mazhar, a BSCS student in the 5th semester at the
+            Islamia University of Bahawalpur (IUB). I enjoy building websites
+            and web applications that are clean and easy to use.
+          </p>
+          <p>
+                     
+            I have completed a MERN stack course (MongoDB, Express.js, React.js
+            and Node.js) and I have done internships at QM Logics and Codomax
+            Digital Solutions. I'm currently doing the Web Development
+            Internship Program at Synent Technologies, where I continue to
+            learn from real projects.
+          
+          </p>
+          <p>
+            My goal is to become a professional full-stack developer and build
+            projects that solve real problems.
+          </p>
+        </div>
+      </div>
+    </section>
+
+       <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li class="skill">
+          <div class="skill-top"><span>HTML</span><span>90%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 90%"></div></div>
+        </li>
+        <li class="skill">
+          <div class="skill-top"><span>CSS</span><span>95%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 80%"></div></div>
+        </li>
+        <li class="skill">
+          <div class="skill-top"><span>JavaScript</span><span>70%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 70%"></div></div>
+        </li>
+        <li class="skill">
+          <div class="skill-top"><span>React.js</span><span>80%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 70%"></div></div>
+        </li>
+        <li class="skill">
+          <div class="skill-top"><span>Node.js &amp; Express.js</span><span>85%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 65%"></div></div>
+        </li>
+                <li class="skill">
+          <div class="skill-top"><span>MySQL</span><span>80%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 80%"></div></div>
+        </li>
+        <li class="skill">
+          <div class="skill-top"><span>MongoDB</span><span>65%</span></div>
+          <div class="bar"><div class="bar-fill" style="width: 65%"></div></div>
+        </li>
+      </ul>
+    </section>
+
+        <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="contact-intro">
+        Want to work together or just say hello? Send me a message.
+      </p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:yourname@example.com">muqaddasmazhar200@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-label">Phone</span>
+          <a href="tel:+920000000000">03297851467</a>
+        </li>
+              <li>
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/muqaddasmazhar200-sketch" target="_blank" rel="noopener">github.com/muqaddasmazhar200-sketch</a>
+        </li>
+                <li>
+          <span class="contact-label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/muqaddas-mazhar-6859b3377/" target="_blank" rel="noopener">linkedin.com/in/muqaddas-mazhar-6859b3377</a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+    
+    <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; 2026 Muqaddas Mazhar. Built with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>

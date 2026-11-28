@@ -1,0 +1,404 @@
+/* ==========================================
+   1. VARIABLES (colors aur fonts yahan badlo)
+   ========================================== */
+:root {
+  --ink: #12222e;        /* dark text aur header ka background */
+  --ink-soft: #4a5b68;   /* halka text */
+  --paper: #f4f7f8;      /* page ka background */
+  --paper-alt: #e6eef0;  /* doosre section ka background */
+  --teal: #1b7f86;       /* main accent color */
+  --teal-dark: #135f65;
+  --sun: #f2b84b;        /* peela highlight color */
+
+  --font-head: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+  --font-body: "Public Sans", "Segoe UI", Arial, sans-serif;
+}
+
+/* ==========================================
+   2. RESET AUR BASE STYLES
+   ========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+a {
+  color: var(--teal-dark);
+}
+
+a:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 3px;
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2 {
+  font-family: var(--font-head);
+  line-height: 1.1;
+}
+
+/* ==========================================
+   3. HEADER (naam aur title)
+   ========================================== */
+/* ==========================================
+   3. HEADER (logo, naam aur title)
+   ========================================== */
+.site-header {
+  background: var(--ink);
+  color: #fff;
+  padding: 0 1.5rem 5rem;
+}
+
+.nav {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.logo-text {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #dbe6ea;
+  text-decoration: none;
+  font-weight: 500;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.nav-links a:hover {
+  border-bottom-color: var(--sun);
+}
+
+/* Hero: left text, right code card */
+.hero {
+  max-width: 1040px;
+  margin: 4rem auto 0;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-hello {
+  color: var(--sun);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.hero-name {
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hero-title {
+  font-size: 1.25rem;
+  color: #b9cad1;
+  margin: 1rem 0 1.5rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.chips li {
+  border: 1px solid #3b5566;
+  border-radius: 999px;
+  padding: 0.25rem 0.9rem;
+  font-size: 0.9rem;
+  color: #dbe6ea;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  border: 2px solid var(--sun);
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  background: #fff;
+  border-color: #fff;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border-color: #5a7385;
+}
+
+.btn-outline:hover {
+  background: transparent;
+  color: var(--sun);
+  border-color: var(--sun);
+}
+
+/* Code card */
+.code-card {
+  background: #0c1922;
+  border: 1px solid #2a4254;
+  border-radius: 12px;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.code-dots {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.code-dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #2f4a5c;
+}
+
+.code-card pre {
+  overflow-x: auto;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #dbe6ea;
+}
+
+.c-key { color: var(--sun); }
+.c-str { color: #7fd6c2; }
+
+/* ==========================================
+   4. SECTIONS (sab ke liye common)
+   ========================================== */
+.section {
+  padding: 5rem 1.5rem;
+}
+
+.section > * {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-alt {
+  background: var(--paper-alt);
+}
+
+.section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+}
+
+.section h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 5px;
+  background: var(--teal);
+  margin-top: 0.6rem;
+  border-radius: 3px;
+}
+
+/* ==========================================
+   5. ABOUT ME
+   ========================================== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 4rem;
+  border: 6px solid var(--sun);
+}
+
+.about-text p {
+  max-width: 60ch;
+  margin-bottom: 1rem;
+  color: var(--ink-soft);
+}
+
+/* ==========================================
+   6. SKILLS
+   ========================================== */
+.skills {
+  display: grid;
+  gap: 1.4rem;
+  max-width: 640px;
+}
+
+.skill-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.bar {
+  height: 12px;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 6px;
+}
+
+/* ==========================================
+   7. CONTACT
+   ========================================== */
+.contact-intro {
+  color: var(--ink-soft);
+  margin-bottom: 1.5rem;
+}
+
+.contact-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.contact-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid #cbd8dc;
+}
+
+.contact-label {
+  width: 90px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   8. FOOTER
+   ========================================== */
+.footer {
+  background: var(--ink);
+  color: #b9cad1;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+}
+
+/* ==========================================
+   9. RESPONSIVE (phone aur chhoti screen)
+   ========================================== */
+/* ==========================================
+   10. HEADER RESPONSIVE FIX
+   ========================================== */
+
+/* Grid ke andar content ko screen se bahar jane se rokta hai */
+.hero > * {
+  min-width: 0;
+}
+
+.code-card {
+  max-width: 100%;
+}
+
+.code-card pre {
+  white-space: pre-wrap;      /* lambi line neeche wrap ho jaye */
+  word-break: break-word;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    margin-top: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header {
+    padding: 0 1rem 3rem;
+  }
+
+  .nav {
+    padding: 1rem 0;
+  }
+
+  .logo-text {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .code-card pre {
+    font-size: 0.8rem;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
